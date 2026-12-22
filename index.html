@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="مولّد إعدادات حساسية PUBG Mobile المقترحة للكاميرا وADS والجيروسكوب، مع دعم العربية والإنجليزية ومختلف الأجهزة.">
+  <title>PUBG Mobile Sensitivity Generator Pro</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Sensitivity Pro home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span class="brand-copy"><strong>SENSITIVITY<span> PRO</span></strong><small>PUBG MOBILE TOOLKIT</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#generator" data-i18n="navGenerator">المولّد</a>
+      <a href="#guide" data-i18n="navGuide">دليل الاستخدام</a>
+    </nav>
+    <button class="language-button" id="languageToggle" type="button" aria-label="Switch language">EN <span>↗</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span><span data-i18n="eyebrow">أداة ضبط مخصصة للاعبين</span></div>
+        <h1><span data-i18n="heroLine1">اصنع إعداداتك.</span><br><em data-i18n="heroLine2">سيطر على ساحة المعركة.</em></h1>
+        <p data-i18n="heroDescription">أنشئ نقطة بداية مناسبة لجهازك وأسلوب لعبك، ثم اضبطها داخل التدريب حتى تصل إلى تحكمك المثالي.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#generator"><span data-i18n="startNow">ابدأ إنشاء الحساسية</span><b>↙</b></a>
+          <span class="hero-note"><i></i><span data-i18n="noAccount">بدون تسجيل · مجاني للاستخدام</span></span>
+        </div>
+        <div class="hero-metrics">
+          <div><strong>4</strong><span data-i18n="metricTypes">أنواع إعدادات</span></div>
+          <div><strong>8</strong><span data-i18n="metricScopes">مستويات منظار</span></div>
+          <div><strong>2</strong><span data-i18n="metricLanguages">لغتان</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Tactical target illustration" role="img">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="target-ring ring-one"></div><div class="target-ring ring-two"></div><div class="target-ring ring-three"></div>
+        <div class="target-cross horizontal"></div><div class="target-cross vertical"></div>
+        <div class="target-center"><span>SP</span></div>
+        <div class="art-tag tag-top"><i></i> AIM CONTROL <b>01</b></div>
+        <div class="art-tag tag-bottom"><span>●</span> TACTICAL / CONFIG</div>
+        <div class="art-coordinates">35° 41' 22.8" N<br>51° 25' 18.4" E</div>
+      </div>
+    </section>
+
+    <section class="generator-section shell" id="generator">
+      <div class="section-heading">
+        <div><div class="section-kicker" data-i18n="workbench">WORKBENCH / 01</div><h2 data-i18n="generatorTitle">مولّد الحساسية</h2><p data-i18n="generatorSubtitle">اختر مواصفاتك وسننشئ لك إعدادات بداية متوازنة.</p></div>
+        <div class="status-pill"><span></span><b data-i18n="readyStatus">جاهز للضبط</b></div>
+      </div>
+
+      <div class="workspace">
+        <aside class="settings-panel panel">
+          <div class="panel-heading"><div class="panel-icon">⌘</div><div><h3 data-i18n="deviceProfile">ملف الجهاز واللعب</h3><small data-i18n="deviceProfileSub">خصص النتيجة حسب احتياجك</small></div><span class="step-number">01</span></div>
+          <form id="settingsForm">
+            <label class="field-label" for="brand" data-i18n="deviceBrand">نوع الجهاز</label>
+            <div class="select-wrap"><select id="brand" name="brand"><option value="samsung">Samsung</option><option value="iphone">iPhone</option><option value="xiaomi">Xiaomi</option><option value="redmi">Redmi</option><option value="oppo">OPPO</option><option value="realme">realme</option><option value="huawei">Huawei</option><option value="other">Other / أخرى</option></select><span>⌄</span></div>
+
+            <label class="field-label" for="screen" data-i18n="screenSize">حجم الشاشة</label>
+            <div class="choice-grid three"><label class="choice"><input type="radio" name="screen" value="small"><span data-i18n="small">صغيرة</span></label><label class="choice"><input type="radio" name="screen" value="medium" checked><span data-i18n="medium">متوسطة</span></label><label class="choice"><input type="radio" name="screen" value="large"><span data-i18n="large">كبيرة</span></label></div>
+
+            <label class="field-label" for="fps" data-i18n="fpsLabel">معدل الإطارات المستهدف</label>
+            <div class="select-wrap"><select id="fps" name="fps"><option value="60">60 FPS</option><option value="90" selected>90 FPS</option><option value="120">120 FPS</option></select><span>⌄</span></div>
+
+            <div class="field-divider"></div>
+            <label class="field-label" for="style" data-i18n="playStyle">أسلوب اللعب</label>
+            <div class="style-options">
+              <label class="style-card"><input type="radio" name="style" value="balanced" checked><span class="style-symbol">◎</span><b data-i18n="balanced">متوازن</b><small data-i18n="balancedDesc">تحكم وثبات</small></label>
+              <label class="style-card"><input type="radio" name="style" value="aggressive"><span class="style-symbol">⚡</span><b data-i18n="aggressive">هجومي</b><small data-i18n="aggressiveDesc">سرعة واستجابة</small></label>
+              <label class="style-card"><input type="radio" name="style" value="precision"><span class="style-symbol">⊕</span><b data-i18n="precision">دقيق</b><small data-i18n="precisionDesc">ثبات وتصويب</small></label>
+            </div>
+
+            <label class="field-label" for="gyro" data-i18n="gyroMode">وضع الجيروسكوب</label>
+            <div class="select-wrap"><select id="gyro" name="gyro"><option value="always" data-i18n="gyroAlways">تشغيل دائم</option><option value="scope" data-i18n="gyroScope">عند فتح المنظار فقط</option><option value="off" data-i18n="gyroOff">إيقاف</option></select><span>⌄</span></div>
+            <button class="button button-primary generate-button" type="submit"><span data-i18n="generate">إنشاء إعدادات الحساسية</span><b>✦</b></button>
+            <p class="form-footnote"><span>ⓘ</span><span data-i18n="formNote">تؤثر الشاشة والإطارات وأسلوب اللعب في القيم؛ اسم الشركة يحدد ملف جهازك فقط.</span></p>
+          </form>
+        </aside>
+
+        <section class="results-panel" aria-live="polite">
+          <div class="results-topline"><div><div class="section-kicker" data-i18n="outputLabel">YOUR CONFIGURATION / OUTPUT</div><h3 data-i18n="yourSettings">إعداداتك المقترحة</h3></div><button id="copyAll" class="button button-outline" type="button"><span data-i18n="copyAll">نسخ الكل</span><b>▣</b></button></div>
+          <div class="result-meta"><span class="meta-chip"><i>⌁</i><span id="deviceSummary">Samsung · 90 FPS</span></span><span class="meta-chip"><i>◉</i><span id="styleSummary">متوازن</span></span><span class="meta-time" id="updatedLabel" data-i18n="initialState">الإعداد الافتراضي</span></div>
+          <div class="sensitivity-grid" id="sensitivityResults">
+            <article class="sensitivity-card" data-category="camera"><div class="sensitivity-card-head"><span class="result-icon">◉</span><div><h4 data-i18n="camera">حساسية الكاميرا</h4><small data-i18n="cameraDesc">حركة الرؤية بدون إطلاق</small></div><button class="copy-section" type="button" data-copy="camera" aria-label="Copy camera sensitivity">▣</button></div><div class="sensitivity-list" data-list="camera"></div></article>
+            <article class="sensitivity-card" data-category="ads"><div class="sensitivity-card-head"><span class="result-icon">⌖</span><div><h4 data-i18n="ads">حساسية ADS</h4><small data-i18n="adsDesc">التحكم أثناء إطلاق النار</small></div><button class="copy-section" type="button" data-copy="ads" aria-label="Copy ADS sensitivity">▣</button></div><div class="sensitivity-list" data-list="ads"></div></article>
+            <article class="sensitivity-card" data-category="gyro"><div class="sensitivity-card-head"><span class="result-icon">⌁</span><div><h4 data-i18n="gyro">حساسية الجيروسكوب</h4><small data-i18n="gyroDesc">تحريك التصويب بإمالة الجهاز</small></div><button class="copy-section" type="button" data-copy="gyro" aria-label="Copy gyroscope sensitivity">▣</button></div><div class="sensitivity-list" data-list="gyro"></div></article>
+            <article class="sensitivity-card" data-category="adsGyro"><div class="sensitivity-card-head"><span class="result-icon">⌖</span><div><h4 data-i18n="adsGyro">ADS للجيروسكوب</h4><small data-i18n="adsGyroDesc">الجيروسكوب أثناء الإطلاق</small></div><button class="copy-section" type="button" data-copy="adsGyro" aria-label="Copy ADS gyroscope sensitivity">▣</button></div><div class="sensitivity-list" data-list="adsGyro"></div></article>
+          </div>
+          <div class="result-disclaimer"><span>!</span><p data-i18n="disclaimer">هذه قيم مقترحة مولّدة وفق تفضيلاتك وليست إعدادات رسمية من PUBG Mobile. ابدأ بها ثم اختبرها وعدّلها في ساحة التدريب.</p></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="guide-section shell" id="guide">
+      <div class="guide-heading"><div class="section-kicker" data-i18n="quickGuide">QUICK GUIDE / 02</div><h2 data-i18n="guideTitle">اضبطها. اختبرها. أتقنها.</h2><p data-i18n="guideSubtitle">أفضل حساسية هي التي تناسب حركة يدك وطريقة لعبك.</p></div>
+      <div class="guide-grid">
+        <article class="guide-card"><span class="guide-number">01</span><div class="guide-icon">⌘</div><h3 data-i18n="guide1Title">اختر ملفك</h3><p data-i18n="guide1Text">حدد نوع جهازك وحجم الشاشة ومعدل الإطارات وأسلوب اللعب.</p></article>
+        <article class="guide-card"><span class="guide-number">02</span><div class="guide-icon">✦</div><h3 data-i18n="guide2Title">أنشئ وانسخ</h3><p data-i18n="guide2Text">اضغط على إنشاء الحساسية، ثم انسخ كل قسم إلى إعدادات اللعبة.</p></article>
+        <article class="guide-card"><span class="guide-number">03</span><div class="guide-icon">◎</div><h3 data-i18n="guide3Title">اختبر وعدّل</h3><p data-i18n="guide3Text">جرّب في ساحة التدريب وعدّل القيم تدريجياً حتى تشعر بالثبات.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell"><a class="brand footer-brand" href="#top"><span class="brand-mark"><span></span><span></span><span></span></span><span class="brand-copy"><strong>SENSITIVITY<span> PRO</span></strong><small>PUBG MOBILE TOOLKIT</small></span></a><p data-i18n="footerText">أداة مستقلة من صنع المجتمع. غير تابعة لشركة PUBG أو KRAFTON.</p><span>© <span id="year"></span> SENSITIVITY PRO</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
